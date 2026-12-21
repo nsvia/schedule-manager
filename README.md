@@ -259,4 +259,4 @@ python profiling/benchmark.py
 
 Автор: Пахорукова Анастасия  
 Группа: ИТ-3  
-Репозиторий: 
+Репозиторий: https://github.com/nsvia/schedule-manager
