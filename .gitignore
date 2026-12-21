@@ -1,0 +1,34 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Тестирование
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Служебные файлы установки
+*.egg-info/
+
+# Результаты работы программы
+data/output.json
+data/analyze.json
+data/stats.json
+data/title-filter.json
+data/date-filter.json
+data/work.json
+data/meetings.json
+data/future.json
+data/invalid.json
+data/app.log
+
+# Профилирование
+profiling/*.prof
